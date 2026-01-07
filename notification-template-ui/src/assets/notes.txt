@@ -1,0 +1,20 @@
+Quill - Quill is a rich text editor library that allows users to create formatted
+notification templates. We are using ReactQuill, which is the React version of Quill.
+
+default vita app port - 5173
+
+Users shall be able to create and edit templates using a rich text editor that supports HTML formatting, including:
+Font styles and sizes
+Bold, italics, underline
+Text and background colors
+Embedded images and logos
+Tables and layout formatting
+Templates should be saved in a structured format that preserves HTML styling.
+
+Template Mode Differentiation:
+
+Templates shall be explicitly tagged by mode: SMS, Email, or PUSH.
+The editor shall adapt its capabilities based on the selected mode:
+SMS: Plain text with optional fallback formatting
+Email: Full HTML support
+PUSH: HTML-lite with support for images and basic styling

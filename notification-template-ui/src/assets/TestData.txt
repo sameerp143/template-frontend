@@ -1,0 +1,112 @@
+
+# ✅ **1. Welcome Email Template**
+
+**Title:** Welcome Email
+
+**Content:**
+
+```
+Hi {{name}},  
+Welcome to our platform!  
+
+Your account was successfully created on {{date}}.  
+If you have any questions, feel free to reach out.  
+
+Thanks,  
+Team Support
+```
+
+---
+
+# ✅ **2. Payment Successful Notification**
+
+**Title:** Payment Success
+
+**Content:**
+
+```
+Hello {{name}},  
+
+We have received your payment of {{amount}} on {{date}}.  
+
+Transaction ID: {{orderId}}  
+
+Thank you for your business.
+```
+
+---
+
+# ✅ **3. Order Shipped Notification**
+
+**Title:** Order Shipped
+
+**Content:**
+
+```
+Hi {{name}},  
+
+Your order {{orderId}} has been shipped on {{date}}.  
+Expected delivery: 3–5 working days.
+
+Track your shipment for more details.
+
+Regards,  
+Logistics Team
+```
+
+---
+
+# ✅ **4. Password Reset Notification**
+
+**Title:** Password Reset
+
+**Content:**
+
+```
+Hello {{name}},  
+
+A password reset request was made for your account on {{date}}.  
+
+If this wasn’t you, please contact support immediately.  
+Otherwise, use the link provided to reset your password.
+
+Stay secure.  
+Team Security
+```
+
+---
+
+# ✅ **5. Low Balance Alert**
+
+**Title:** Low Balance Alert
+
+**Content:**
+
+```
+Dear {{name}},  
+
+Your wallet balance is below the minimum threshold.  
+Current balance: {{amount}}  
+
+Please recharge to continue using our services without interruption.
+
+Thank you.
+```
+
+---
+
+# ✅ **6. Subscription Renewal Reminder**
+
+**Title:** Subscription Renewal
+
+**Content:**
+
+```
+Hi {{name}},  
+
+Your subscription will expire on {{date}}.  
+Renew now to avoid service interruption.  
+
+Amount due: {{amount}}  
+
+Thank you for staying with us!

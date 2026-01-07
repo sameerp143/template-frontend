@@ -1,0 +1,42 @@
+/* Fix editor container height */
+.editor-fixed {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fix Quill editor scroll area */
+.editor-fixed .ql-container {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Fix textarea (SMS mode) */
+.sms-textarea {
+  height: 300px;
+  resize: none;
+}
+
+/* Fix right panel cards */
+.fixed-panel {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Prevent layout jump */
+.card {
+  height: auto;
+  width: max-content;
+}
+
+.card-header {
+  font-family: sans-serif;
+  /* font-family: var(--font-primary-bold); */
+  font-weight: 700;
+  color: rgb(45, 45, 142);
+}
+
+/* Windows scrollbar stability */
+body {
+  overflow-y: scroll;
+}
